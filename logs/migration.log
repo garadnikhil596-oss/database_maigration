@@ -1,0 +1,12 @@
+2026-12-03 01:37:36 | MigrationLogger | INFO | main.py:9 | Migration Started
+2026-12-03 01:37:37 | MigrationLogger | INFO | main.py:14 | Data Extracted Successfully
+2026-12-03 01:37:37 | MigrationLogger | INFO | main.py:18 | Migration Completed Successfully
+2026-12-03 01:39:21 | MigrationLogger | INFO | main.py:9 | Migration Started
+2026-12-03 01:39:21 | MigrationLogger | INFO | main.py:14 | Data Extracted Successfully
+2026-12-03 01:39:21 | MigrationLogger | INFO | main.py:18 | Migration Completed Successfully
+2026-12-03 01:44:56 | MigrationLogger | INFO | main.py:9 | Migration Started
+2026-12-03 01:44:57 | MigrationLogger | INFO | main.py:14 | Data Extracted Successfully
+2026-12-03 01:44:57 | MigrationLogger | INFO | main.py:18 | Migration Completed Successfully
+2026-12-03 01:46:13 | MigrationLogger | INFO | main.py:9 | Migration Started
+2026-12-03 01:46:13 | MigrationLogger | INFO | main.py:14 | Data Extracted Successfully
+2026-12-03 01:46:13 | MigrationLogger | INFO | main.py:18 | Migration Completed Successfully

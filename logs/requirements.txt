@@ -1,0 +1,6 @@
+sqlalchemy
+pyodbc
+psycopg2-binary
+
+
+.\SQLEXPRESS
