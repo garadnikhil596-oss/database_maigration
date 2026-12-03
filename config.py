@@ -9,5 +9,5 @@ TARGET_CONFIG = {
     "port": 5432,
     "database": "Migration_Target",
     "username": "postgres",
-    "password": "1993"
+    "password": ""
 }
